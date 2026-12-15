@@ -18,7 +18,7 @@ export default {
       {
         hid: 'description',
         name: 'description',
-        content: 'Complete Code Editor for WordPress. Finally, a simple, intuitive interface and easy workflow for WordPress custom codes.',
+        content: 'File-based WordPress code editor & snippet manager with PHP Crash Guard, AI Assistant, Smart Conditional Logic, WooCommerce Auto-Insert, Revisions & 90 Templates.',
       },
 
       // Twitter
@@ -42,7 +42,7 @@ export default {
       {
         hid: 'twitter:description',
         name: 'twitter:description',
-        content: 'Complete Code Editor for WordPress. Finally, a simple, intuitive interface and easy workflow for WordPress custom codes.',
+        content: 'File-based WordPress code editor & snippet manager with PHP Crash Guard, AI Assistant, Smart Conditional Logic, WooCommerce Auto-Insert, Revisions & 90 Templates.',
       },
       {
         hid: 'twitter:image',
@@ -67,7 +67,7 @@ export default {
       {
         hid: 'og:description',
         property: 'og:description',
-        content: 'Complete Code Editor for WordPress. Finally, a simple, intuitive interface and easy workflow for WordPress custom codes.',
+        content: 'File-based WordPress code editor & snippet manager with PHP Crash Guard, AI Assistant, Smart Conditional Logic, WooCommerce Auto-Insert, Revisions & 90 Templates.',
       },
       {
         hid: 'og:image',
@@ -211,7 +211,7 @@ export default {
   },
 
   sitemap: {
-    hostname: 'https://codekitwp.com',
+    hostname: 'https://www.codekitwp.com',
     gzip: true,
     exclude: ['/secret', '/admin/**', '/thank-you'],
     routes: ['/', '/features', '/pricing', '/support', '/account', '/affiliates', '/policies/privacy-policy', '/policies/refund-policy', '/policies/tos'],

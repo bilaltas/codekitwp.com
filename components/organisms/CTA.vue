@@ -5,6 +5,7 @@
 				Get started with the <br />
 				<span class="font-semibold">#1 Code Editor for WordPress</span>
 			</h3>
+			<p class="mt-4 text-base text-dark-300">7-day free trial (no credit card required) &bull; Annual or One-Time Lifetime plans &bull; 7-day money-back guarantee.</p>
 			<div class="mt-6 group">
 				<AtomsBuyButtonLg>Buy CodeKit Pro</AtomsBuyButtonLg>
 				<br />

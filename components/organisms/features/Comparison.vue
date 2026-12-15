@@ -39,13 +39,39 @@
 
 										<span class="text-base font-medium text-dark-500">/year</span>
 									</p>
-									<p class="mt-4 mb-16 text-[16px] leading-relaxed text-dark-500">Extra Languages, Editor Enhancements, Advanced Code Release Locations, Includes GUI, AI Assistant &amp; 7-Day Free Trial. Annual or Lifetime.</p>
+									<p class="mt-4 mb-16 text-[16px] leading-relaxed text-dark-500">AI Assistant, Shortcodes &amp; WooCommerce Auto-Insert, Smart Conditional Logic, 75+ PRO Templates, Revisions &amp; Diffs, JSON Export/Import &amp; 4 Extra Languages. 7-Day Free Trial — Annual or Lifetime.</p>
 									<nuxt-link to="/pricing/" class="absolute bottom-0 flex-grow w-full py-2 text-base font-semibold text-center text-white transition-all bg-red-500 border border-transparent rounded-sm hover:bg-red-700">Buy Pro Now</nuxt-link>
 								</div>
 							</td>
 						</tr>
 						<tr>
 							<th class="py-3 pl-6 text-lg font-medium text-left bg-white border rounded-sm shadow-sm border-dark-100 text-dark-800" colspan="3" scope="colgroup">Editor Features</th>
+						</tr>
+						<tr>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">PHP Syntax Check &amp; Automatic Crash Guard</th>
+							<td class="px-6 py-5">
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in Free</span>
+							</td>
+							<td class="px-6 py-5">
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in PRO</span>
+							</td>
+						</tr>
+						<tr>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">Embedded Snippet Library</th>
+							<td class="px-6 py-5">
+								<div class="flex items-center gap-2 text-sm text-dark-600">
+									<AtomsCheckIcon />
+									<span>15 Starter</span>
+								</div>
+							</td>
+							<td class="px-6 py-5">
+								<div class="flex items-center gap-2 text-sm font-medium text-dark-700">
+									<AtomsCheckIcon />
+									<span>90 Templates (75 PRO)</span>
+								</div>
+							</td>
 						</tr>
 						<tr>
 							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">AI Code Generation, Fix and Optimization</th>
@@ -59,8 +85,75 @@
 							</td>
 						</tr>
 						<tr>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">1-Click &ldquo;Fix with AI&rdquo; on Syntax &amp; Compile Errors</th>
+							<td class="px-6 py-5">
+								<AtomsMinusIcon />
+								<span class="sr-only">Not included in Free</span>
+							</td>
+							<td class="px-6 py-5">
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in PRO</span>
+							</td>
+						</tr>
+						<tr>
 							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">
-								Advanced Code Release Locations <br />
+								Shortcode &amp; Auto-Insert Placement <br />
+								<i class="text-xs">Post Content, After Nth Paragraph &amp; 9 WooCommerce Hooks</i>
+							</th>
+							<td class="px-6 py-5">
+								<AtomsMinusIcon />
+								<span class="sr-only">Not included in Free</span>
+							</td>
+							<td class="px-6 py-5">
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in PRO</span>
+							</td>
+						</tr>
+						<tr>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">
+								Smart Conditional Logic Builder <br />
+								<i class="text-xs">URL/Regex, Login State, Roles, Devices, Dates &amp; WooCommerce</i>
+							</th>
+							<td class="px-6 py-5">
+								<AtomsMinusIcon />
+								<span class="sr-only">Not included in Free</span>
+							</td>
+							<td class="px-6 py-5">
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in PRO</span>
+							</td>
+						</tr>
+						<tr>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">
+								Code Revisions, Side-by-Side Diff &amp; 1-Click Safe Restore <br />
+								<i class="text-xs">Up to 20 snapshots per snippet</i>
+							</th>
+							<td class="px-6 py-5">
+								<AtomsMinusIcon />
+								<span class="sr-only">Not included in Free</span>
+							</td>
+							<td class="px-6 py-5">
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in PRO</span>
+							</td>
+						</tr>
+						<tr>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">
+								Portable JSON Export &amp; Import <br />
+								<i class="text-xs">Zero cloud account required</i>
+							</th>
+							<td class="px-6 py-5">
+								<AtomsMinusIcon />
+								<span class="sr-only">Not included in Free</span>
+							</td>
+							<td class="px-6 py-5">
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in PRO</span>
+							</td>
+						</tr>
+						<tr>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">
+								Advanced Code Release Locations (Scalable AJAX Picker) <br />
 								<i class="text-xs">Page, Posts, Post Type, Categories / Terms, Archives / Taxonomies, Templates</i>
 							</th>
 							<td class="px-6 py-5">

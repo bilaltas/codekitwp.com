@@ -4,7 +4,7 @@
 			<div class="justify-start text-left md:justify-center md:text-center feature-section">
 				<AtomsSectionTitle>The most powerful integrated IDE</AtomsSectionTitle>
 				<AtomsSectionContent>
-					With the power of our integrated IDE, Custom Code will significantly <strong>boost your development efficiency.</strong> <br class="hidden lg:block" />
+					With the power of our integrated IDE, CodeKit will significantly <strong>boost your development efficiency.</strong> <br class="hidden lg:block" />
 					The features also provide continuous development and urgent deployment of codes without effort. <br class="hidden lg:block" />
 					It is actually just <strong>like your favorite code editor.</strong>
 				</AtomsSectionContent>
@@ -20,7 +20,7 @@
 							AI Code Generation, <br class="hidden md:block" />
 							Fix & Optimization
 						</AtomsSectionTitle>
-						<AtomsSectionContent>CodeKit natively integrates advanced <strong>AI capabilities</strong> to write, debug, and optimize your code on the fly. Whether you need an entirely new feature written from scratch or a complex bug fixed in seconds, CodeKit's AI assistant is just a click away.</AtomsSectionContent>
+						<AtomsSectionContent>CodeKit natively integrates <strong>Google Gemini &amp; OpenAI</strong> to generate, debug, and optimize snippets on the fly — including <strong>1-click &ldquo;Fix with AI&rdquo;</strong> directly from syntax or compile error banners.</AtomsSectionContent>
 						<AtomsFeaturesLink />
 					</div>
 				</div>
@@ -52,7 +52,7 @@
 							Place your code <br class="hidden md:block" />
 							wherever you want
 						</AtomsSectionTitle>
-						<AtomsSectionContent>Just like you can write device-specific codes on CodeKit, you can write <strong>location specific codes</strong> as well. Choose wide range of locations such as pages, admin area, custom post types, taxonomies, categories and much more and let CodeKit deploy your code according your selections.</AtomsSectionContent>
+						<AtomsSectionContent>Place snippets via <code>[codekit id=&quot;...&quot;]</code> <strong>Shortcodes</strong>, <strong>Auto-Insert</strong> (Post Content, After Nth Paragraph, and 9 WooCommerce hooks), or target Pages, Post Types, Taxonomies &amp; <strong>Smart Conditional Logic</strong> (URL/Regex, Roles, Devices, Dates &amp; WooCommerce).</AtomsSectionContent>
 						<AtomsFeaturesLink />
 					</div>
 				</div>
@@ -71,6 +71,22 @@
 				</div>
 				<div class="order-2 md:order-2">
 					<img v-lazy-load class="md:w-full" src="~static/images/feature-3.svg" alt="CodeKit's supported code include" />
+				</div>
+			</div>
+			<div class="grid grid-cols-1 gap-8 my-24 text-left feature-section lg:grid-cols-2 lg:gap-20 lg:my-20">
+				<div class="order-2 md:order-1">
+					<img v-lazy-load class="border rounded-2xl shadow-xl md:w-full border-dark-100" src="~static/images/screenshot-6.png" alt="CodeKit 90-Template Snippet Library" />
+				</div>
+				<div class="flex items-center order-1 align-center md:order-1">
+					<div class="flex-1">
+						<AtomsSectionSub>Safety &amp; Productivity</AtomsSectionSub>
+						<AtomsSectionTitle>
+							Built-in Crash Guard, <br class="hidden md:block" />
+							Revisions &amp; 90 Templates
+						</AtomsSectionTitle>
+						<AtomsSectionContent>Every PHP snippet passes <strong>Pre-Save Syntax Check &amp; Automatic Crash Guard</strong> before touching your live site. Track up to 20 <strong>Code Revisions with Side-by-Side Diffs</strong>, browse <strong>90 tested templates</strong>, and migrate anytime with <strong>Portable JSON Export &amp; Import</strong>.</AtomsSectionContent>
+						<AtomsFeaturesLink />
+					</div>
 				</div>
 			</div>
 		</div>

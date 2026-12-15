@@ -11,12 +11,12 @@
 			<AtomsHeroSub>
 				Meet the best way to add/edit/manage custom code blocks right in <br class="hidden md:block" />
 				your WordPress admin dashboard without ever dealing with built-in editor. <br class="hidden md:block" />
-				<span class="block mt-3 font-medium text-primary">Now with AI-powered Code Generation, Fix and Optimization!</span>
+				<span class="block mt-3 font-medium text-primary">Now with AI Code Assistant, Smart Conditional Logic, WooCommerce Auto-Insert, Code Revisions &amp; 90 Ready-to-Use Templates.</span>
 			</AtomsHeroSub>
 
 			<AtomsBuyButtonLg>Give CodeKit a try</AtomsBuyButtonLg>
 
-			<span class="flex justify-start md:justify-center text-[16.5px] font-base text-dark-600 mt-2.5">Trusted by 7,000+ WordPress sites</span>
+			<span class="flex justify-start md:justify-center text-[16.5px] font-base text-dark-600 mt-2.5">Trusted by 7,000+ WordPress sites &bull; 7-Day Free Trial (No Card Required) &bull; Annual or Lifetime</span>
 
 			<div class="relative mt-12 md:mt-32">
 				<span class="absolute hidden right-2 -top-28 xl:-right-10 xl:-top-32 lg:block">

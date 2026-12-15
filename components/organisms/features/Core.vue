@@ -19,7 +19,7 @@
 								</svg>
 								Wide-range of language support
 							</h3>
-							<p class="mt-2 text-[18px] leading-relaxed text-dark-600">CodeKit is the one and only plugin that supports more than 10+ languages in a single plugin. Do range of improvements without worrying about compilers and compatibility.</p>
+							<p class="mt-2 text-[18px] leading-relaxed text-dark-600">CodeKit supports <strong>9 languages &amp; preprocessors</strong> in one plugin — CSS, SCSS, JavaScript, HTML, and PHP in Free, plus LESS, Stylus, CoffeeScript, and PUG in PRO — all compiled into clean native files without fragile <code>eval()</code>.</p>
 						</div>
 						<div class="my-10 text-white feature-block">
 							<h4 class="flex items-center text-[22px] font-semibold tracking-tight text-dark-700">
@@ -30,6 +30,16 @@
 								Device specific development
 							</h4>
 							<p class="mt-2 text-[18px] leading-relaxed text-dark-600">Still not tired of writing media queries? Give it a try to editor device tabs for device-specific development. They are pre-configured according to the standards but you can always change it in the settings.</p>
+						</div>
+						<div class="my-10 text-white feature-block">
+							<h4 class="flex items-center text-[22px] font-semibold tracking-tight text-dark-700">
+								<svg class="inline-flex mr-2" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" aria-hidden="true">
+									<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#c33030" />
+									<path d="m9 12 2 2 4-4" />
+								</svg>
+								PHP Syntax Check &amp; Crash Guard
+							</h4>
+							<p class="mt-2 text-[18px] leading-relaxed text-dark-600">Validate PHP syntax before saving and auto-pause fatal snippets automatically with Safe Mode recovery — never get locked out of your WordPress dashboard by a typo.</p>
 						</div>
 					</div>
 				</div>
@@ -57,32 +67,43 @@
 						</h4>
 						<p class="mt-2 text-[18px] leading-relaxed text-dark-600">We all know that developers are loyal to their IDE’s because all of the extensions, the interface, the colors and even typography. With CodeKit, you can customize your integrated IDE easily and make it more like your local IDE.</p>
 					</div>
+
+					<div class="my-10 text-white feature-block">
+						<h4 class="flex items-center text-[22px] font-semibold tracking-tight text-dark-700">
+							<svg class="inline-flex mr-2" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" aria-hidden="true">
+								<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+								<path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#c33030" />
+							</svg>
+							Embedded Snippet Library
+						</h4>
+						<p class="mt-2 text-[18px] leading-relaxed text-dark-600">Browse 90 production-ready templates (15 Free starter + 75 PRO WooCommerce, SEO, Performance &amp; Security snippets) with 1-click Draft install.</p>
+					</div>
 				</div>
 			</div>
-			<div class="grid grid-cols-3 gap-6 mt-6 screenshots">
+			<div class="grid grid-cols-1 gap-6 mt-6 md:grid-cols-3 screenshots">
 				<a href="/images/screenshot-1.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-1.png" alt="CodeKit Feature 1" />
-					<span>All codes screen</span>
+					<img src="~static/images/screenshot-1.png" alt="CodeKit All Codes overview screen" />
+					<span>All Codes &amp; quick shortcode copy</span>
 				</a>
 				<a href="/images/screenshot-2.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-2.png" alt="CodeKit Feature 2" />
-					<span>The code editor</span>
+					<img src="~static/images/screenshot-2.png" alt="CodeKit IDE code editor and breakpoint tabs" />
+					<span>IDE code editor &amp; breakpoint tabs</span>
 				</a>
 				<a href="/images/screenshot-3.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-3.png" alt="CodeKit Feature 3" />
-					<span>Sample PHP code</span>
+					<img src="~static/images/screenshot-3.png" alt="CodeKit Smart Conditional Logic builder" />
+					<span>Smart Conditional Logic builder</span>
 				</a>
 				<a href="/images/screenshot-4.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-4.png" alt="CodeKit Feature 4" />
-					<span>Sample HTML code</span>
+					<img src="~static/images/screenshot-4.png" alt="CodeKit Shortcode and WooCommerce Auto-Insert placement" />
+					<span>Shortcode &amp; WooCommerce Auto-Insert</span>
 				</a>
 				<a href="/images/screenshot-5.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-5.png" alt="CodeKit Feature 5" />
-					<span>Editor settings</span>
+					<img src="~static/images/screenshot-5.png" alt="CodeKit Code Revisions and Side-by-Side Diff viewer" />
+					<span>Code Revisions &amp; side-by-side diff</span>
 				</a>
 				<a href="/images/screenshot-6.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-6.png" alt="CodeKit Feature 6" />
-					<span>Style breakpoints</span>
+					<img src="~static/images/screenshot-6.png" alt="CodeKit 90-Template Snippet Library" />
+					<span>90-Template Snippet Library</span>
 				</a>
 			</div>
 		</div>

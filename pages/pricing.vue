@@ -24,6 +24,7 @@
 							class="px-6 py-2.5 text-sm font-semibold transition-all rounded-sm focus:outline-none"
 						>
 							Lifetime (One-Time)
+							<span class="ml-1.5 px-1.5 py-0.5 text-[10px] font-bold uppercase rounded-sm" :class="billingCycle === 'lifetime' ? 'bg-white text-red-500' : 'bg-red-100 text-red-600'">Pay Once</span>
 						</button>
 					</div>
 					<p class="mt-3 text-sm text-dark-500">
@@ -196,7 +197,37 @@
 					</div>
 				</div>
 
-				<div class="max-w-3xl p-5 mx-auto mt-12 text-center border rounded-sm bg-dark-50 border-dark-200">
+				<div class="max-w-4xl p-6 mx-auto mt-12 border rounded-sm bg-white border-dark-200">
+					<h3 class="mb-4 text-base font-semibold text-center uppercase tracking-wide text-dark-800">Everything Included in CodeKit PRO</h3>
+					<ul class="grid grid-cols-1 gap-3 text-sm md:grid-cols-2 lg:grid-cols-3 text-dark-700">
+						<li class="flex items-center">
+							<svg width="12" height="8" fill="none" class="mr-2.5 flex-shrink-0 text-teal-400"><path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
+							AI Code Assistant (Gemini &amp; OpenAI + 1-Click Fix)
+						</li>
+						<li class="flex items-center">
+							<svg width="12" height="8" fill="none" class="mr-2.5 flex-shrink-0 text-teal-400"><path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
+							Shortcodes &amp; WooCommerce Auto-Insert (9 Hooks)
+						</li>
+						<li class="flex items-center">
+							<svg width="12" height="8" fill="none" class="mr-2.5 flex-shrink-0 text-teal-400"><path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
+							Smart Conditional Logic (AND/OR Rules)
+						</li>
+						<li class="flex items-center">
+							<svg width="12" height="8" fill="none" class="mr-2.5 flex-shrink-0 text-teal-400"><path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
+							75+ PRO Snippet Library Templates
+						</li>
+						<li class="flex items-center">
+							<svg width="12" height="8" fill="none" class="mr-2.5 flex-shrink-0 text-teal-400"><path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
+							Code Revisions, Diff Viewer &amp; 1-Click Restore
+						</li>
+						<li class="flex items-center">
+							<svg width="12" height="8" fill="none" class="mr-2.5 flex-shrink-0 text-teal-400"><path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>
+							Portable JSON Export/Import &amp; 4 Extra Preprocessors
+						</li>
+					</ul>
+				</div>
+
+				<div class="max-w-3xl p-5 mx-auto mt-6 text-center border rounded-sm bg-dark-50 border-dark-200">
 					<p class="text-sm text-dark-700">
 						<strong>7-Day Free Trial (No Credit Card Required)</strong> &bull; <strong>7-Day Money-Back Guarantee</strong> &bull; Existing active subscribers keep their legacy renewal price automatically.
 					</p>
