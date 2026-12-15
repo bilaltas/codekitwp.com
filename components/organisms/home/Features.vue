@@ -33,7 +33,7 @@
 							Directly integrate <br class="hidden md:block" />
 							any type of code
 						</AtomsSectionTitle>
-						<AtomsSectionContent>CodeKit integrates <strong>syntax highlighting</strong>, <strong>autocompletion</strong> with <strong>advanced navigation</strong> of your codes. A truly ideal for both experienced developers and WordPress users who want to add simple codes to their websites. With CodeKit, you can also add your <strong>code for device-specific resolutions</strong> which is perfect for many reasons. </AtomsSectionContent>
+						<AtomsSectionContent>CodeKit integrates <strong>syntax highlighting</strong>, <strong>autocompletion</strong> with <strong>advanced navigation</strong> of your codes. Truly ideal for both experienced developers and WordPress users who want to add simple codes to their websites. With CodeKit, you can also add your <strong>code for device-specific resolutions</strong> which is perfect for many reasons.</AtomsSectionContent>
 						<AtomsFeaturesLink />
 					</div>
 				</div>

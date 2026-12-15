@@ -1,20 +1,49 @@
 <template>
 	<main id="pricing">
 		<OrganismsPricingHero />
-		<div class="relative pb-36">
+		<div class="relative pb-28">
 			<div class="container">
-				<div class="grid flex-col items-center grid-cols-1 gap-4 text-sm lg:gap-8 md:grid-cols-2 lg:grid-cols-3 lg:space-y-0">
-					<div class="border-2 border-dark-200 rounded-sm shadow-sm flex flex-col px-12 pt-12 lg:pt-14 lg:pb-[5.25rem] lg:px-8">
+				<div class="flex flex-col items-center justify-center mb-10">
+					<div class="inline-flex p-1 border-2 rounded-sm bg-dark-50 border-dark-200" role="tablist" aria-label="Billing cycle">
+						<button
+							type="button"
+							role="tab"
+							:aria-selected="billingCycle === 'annual'"
+							@click="billingCycle = 'annual'"
+							:class="billingCycle === 'annual' ? 'bg-dark-800 text-white shadow-sm' : 'text-dark-600 hover:text-dark-800'"
+							class="px-6 py-2.5 text-sm font-semibold transition-all rounded-sm focus:outline-none"
+						>
+							Annual
+						</button>
+						<button
+							type="button"
+							role="tab"
+							:aria-selected="billingCycle === 'lifetime'"
+							@click="billingCycle = 'lifetime'"
+							:class="billingCycle === 'lifetime' ? 'bg-red-500 text-white shadow-sm' : 'text-dark-600 hover:text-dark-800'"
+							class="px-6 py-2.5 text-sm font-semibold transition-all rounded-sm focus:outline-none"
+						>
+							Lifetime (One-Time)
+						</button>
+					</div>
+					<p class="mt-3 text-sm text-dark-500">
+						Try PRO free for <strong>7 days (no credit card required)</strong> inside the plugin or below — plus a <strong>7-day money-back guarantee</strong>.
+					</p>
+				</div>
+
+				<div class="grid flex-col items-stretch grid-cols-1 gap-4 text-sm lg:gap-8 md:grid-cols-2 lg:grid-cols-3 lg:space-y-0">
+					<!-- Single Site -->
+					<div class="border-2 border-dark-200 rounded-sm shadow-sm flex flex-col px-12 pt-12 pb-12 lg:pt-14 lg:pb-[5.25rem] lg:px-8">
 						<h2 class="mb-2 font-semibold tracking-wide text-center uppercase text-dark-800">Single Site</h2>
 						<dl class="flex flex-col items-center mb-auto text-dark-800">
 							<div class="mb-6">
 								<dt class="sr-only">Price</dt>
 								<dd class="text-base font-medium text-dark-400">
 									<span class="flex items-center justify-center mt-3">
-										<span class="mx-3 text-[50px] font-bold tracking-tight text-dark-800">$39</span>
+										<span class="mx-3 text-[50px] font-bold tracking-tight text-dark-800">{{ billingCycle === 'lifetime' ? '$129' : '$49' }}</span>
 										<span class="text-dark-800">USD</span>
 									</span>
-									<span class="block mt-4 text-sm font-normal text-center">(per year)</span>
+									<span class="block mt-4 text-sm font-normal text-center">{{ billingCycle === 'lifetime' ? '(one-time payment)' : '(per year)' }}</span>
 								</dd>
 							</div>
 							<div class="space-y-4 text-[17px]">
@@ -35,36 +64,95 @@
 									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
 										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
 									</svg>
-									Support for 1 Website
+									{{ billingCycle === 'lifetime' ? 'Lifetime Updates' : 'Updates for 1 Year' }}
 								</dd>
 								<dd class="flex items-center">
 									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
 										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
 									</svg>
-									Updates for 1 Website
-								</dd>
-								<dd class="flex items-center">
-									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
-										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-									</svg>
-									Priority Support
+									Priority Email Support
 								</dd>
 							</div>
 						</dl>
-						<a href="https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/1/" class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all rounded-sm bg-dark-400 sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none" @click.prevent="openPopup('1')">Get this package</a>
-						<div class="lg:hidden h-0.5 mx-3 bg-gradient-to-r from-transparent via-dark-50 to-transparent opacity-30 mt-12"></div>
+						<a
+							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/1/billing_cycle/' + billingCycle + '/'"
+							class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all rounded-sm bg-dark-400 sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none"
+							@click.prevent="openPopup('1')"
+						>Get this package</a>
+						<a
+							href="https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/1/?trial=free"
+							class="block mt-3 text-xs font-medium text-center underline text-dark-500 hover:text-dark-800"
+							@click.prevent="openPopup('1', true)"
+						>Or start 7-day free trial</a>
 					</div>
-					<div class="border-2 border-red-500 rounded-sm shadow-sm flex flex-col px-12 pt-12 lg:pt-14 lg:pb-[5.25rem] lg:px-8">
+
+					<!-- 5 Sites -->
+					<div class="border-2 border-dark-200 rounded-sm shadow-sm flex flex-col px-12 pt-12 pb-12 lg:pt-14 lg:pb-[5.25rem] lg:px-8">
+						<h2 class="mb-2 font-semibold tracking-wide text-center uppercase text-dark-800">Up to 5 Sites</h2>
+						<dl class="flex flex-col items-center mb-auto text-dark-800">
+							<div class="mb-6">
+								<dt class="sr-only">Price</dt>
+								<dd class="text-base font-medium text-dark-400">
+									<span class="flex items-center justify-center mt-3">
+										<span class="mx-3 text-[50px] font-bold tracking-tight text-dark-800">{{ billingCycle === 'lifetime' ? '$229' : '$89' }}</span>
+										<span class="text-dark-800">USD</span>
+									</span>
+									<span class="block mt-4 text-sm font-normal text-center">{{ billingCycle === 'lifetime' ? '(one-time payment)' : '(per year)' }}</span>
+								</dd>
+							</div>
+							<div class="space-y-4 text-[17px]">
+								<dt class="sr-only">Features</dt>
+								<dd class="flex items-center font-bold">
+									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
+										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+									</svg>
+									All Pro Features +
+								</dd>
+								<dd class="flex items-center">
+									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
+										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+									</svg>
+									License for 5 Websites
+								</dd>
+								<dd class="flex items-center">
+									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
+										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+									</svg>
+									{{ billingCycle === 'lifetime' ? 'Lifetime Updates' : 'Updates for 1 Year' }}
+								</dd>
+								<dd class="flex items-center">
+									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
+										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+									</svg>
+									Priority Email Support
+								</dd>
+							</div>
+						</dl>
+						<a
+							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/5/billing_cycle/' + billingCycle + '/'"
+							class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all rounded-sm bg-dark-400 sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none"
+							@click.prevent="openPopup('5')"
+						>Get this package</a>
+						<a
+							href="https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/5/?trial=free"
+							class="block mt-3 text-xs font-medium text-center underline text-dark-500 hover:text-dark-800"
+							@click.prevent="openPopup('5', true)"
+						>Or start 7-day free trial</a>
+					</div>
+
+					<!-- Unlimited Websites -->
+					<div class="relative border-2 border-red-500 rounded-sm shadow-sm flex flex-col px-12 pt-12 pb-12 lg:pt-14 lg:pb-[5.25rem] lg:px-8">
+						<span class="absolute top-0 px-4 py-1 text-xs font-bold tracking-wider text-white uppercase transform -translate-x-1/2 -translate-y-1/2 bg-red-500 rounded-full left-1/2">Best Value</span>
 						<h2 class="mb-2 font-semibold tracking-wide text-center text-red-500 uppercase">Unlimited Websites</h2>
 						<dl class="flex flex-col items-center mb-auto text-dark-800">
 							<div class="mb-6">
 								<dt class="sr-only">Price</dt>
 								<dd class="text-base font-medium text-dark-400">
-									<span class="flex items-center justify-center mt-3 ">
-										<span class="mx-3 text-[50px] font-bold tracking-tight text-dark-800">$89</span>
+									<span class="flex items-center justify-center mt-3">
+										<span class="mx-3 text-[50px] font-bold tracking-tight text-dark-800">{{ billingCycle === 'lifetime' ? '$349' : '$149' }}</span>
 										<span class="text-dark-800">USD</span>
 									</span>
-									<span class="block mt-4 text-sm font-normal text-center">(per year)</span>
+									<span class="block mt-4 text-sm font-normal text-center">{{ billingCycle === 'lifetime' ? '(one-time payment)' : '(per year)' }}</span>
 								</dd>
 							</div>
 							<div class="space-y-4 text-[17px]">
@@ -85,74 +173,33 @@
 									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
 										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
 									</svg>
-									Support for Unlimited Websites
+									{{ billingCycle === 'lifetime' ? 'Lifetime Updates' : 'Updates for 1 Year' }}
 								</dd>
 								<dd class="flex items-center">
 									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
 										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
 									</svg>
-									Updates for Unlimited Websites
-								</dd>
-								<dd class="flex items-center">
-									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
-										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-									</svg>
-									Priority Support
+									Priority Email Support
 								</dd>
 							</div>
 						</dl>
-						<a href="https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/unlimited/" class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all bg-red-500 rounded-sm sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none" @click.prevent="openPopup('unlimited')">Get this package</a>
-						<div class="lg:hidden h-0.5 mx-3 bg-gradient-to-r from-transparent via-dark-50 to-transparent opacity-30 mt-12"></div>
+						<a
+							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/unlimited/billing_cycle/' + billingCycle + '/'"
+							class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all bg-red-500 rounded-sm sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none"
+							@click.prevent="openPopup('unlimited')"
+						>Get this package</a>
+						<a
+							href="https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/unlimited/?trial=free"
+							class="block mt-3 text-xs font-medium text-center underline text-dark-500 hover:text-dark-800"
+							@click.prevent="openPopup('unlimited', true)"
+						>Or start 7-day free trial</a>
 					</div>
-					<div class="border-2 border-dark-200 rounded-sm flex flex-col lg:order-1 px-12 pt-12 lg:pt-14 pb-[5.25rem] lg:px-8">
-						<h2 class="mb-2 font-semibold tracking-wide text-center uppercase text-dark-800">Up to 3 Sites</h2>
-						<dl class="flex flex-col items-center mb-auto text-dark-800">
-							<div class="mb-6">
-								<dt class="sr-only">Price</dt>
-								<dd class="text-base font-medium text-dark-400">
-									<span class="flex items-center justify-center mt-3">
-										<span class="mx-3 text-[50px] font-bold tracking-tight text-dark-800">$59</span>
-										<span class="text-dark-800">USD</span>
-									</span>
-									<span class="block mt-4 text-sm font-normal text-center">(per year)</span>
-								</dd>
-							</div>
-							<div class="space-y-4 text-[17px]">
-								<dt class="sr-only">Features</dt>
-								<dd class="flex items-center font-bold">
-									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
-										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-									</svg>
-									All Pro Features +
-								</dd>
-								<dd class="flex items-center">
-									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
-										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-									</svg>
-									License for 3 Websites
-								</dd>
-								<dd class="flex items-center">
-									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
-										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-									</svg>
-									Support for 3 Websites
-								</dd>
-								<dd class="flex items-center">
-									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
-										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-									</svg>
-									Updates for 3 Websites
-								</dd>
-								<dd class="flex items-center">
-									<svg width="12" height="8" fill="none" class="mr-3 text-teal-400">
-										<path d="M1.5 4.5l2.236 2.236a1 1 0 001.467-.056L10.5.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-									</svg>
-									Priority Support
-								</dd>
-							</div>
-						</dl>
-						<a href="https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/3/" class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all rounded-sm bg-dark-400 sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none" @click.prevent="openPopup('3')">Get this package</a>
-					</div>
+				</div>
+
+				<div class="max-w-3xl p-5 mx-auto mt-12 text-center border rounded-sm bg-dark-50 border-dark-200">
+					<p class="text-sm text-dark-700">
+						<strong>7-Day Free Trial (No Credit Card Required)</strong> &bull; <strong>7-Day Money-Back Guarantee</strong> &bull; Existing active subscribers keep their legacy renewal price automatically.
+					</p>
 				</div>
 			</div>
 		</div>
@@ -166,7 +213,8 @@
 export default {
 	data() {
 		return {
-			handler: null
+			handler: null,
+			billingCycle: "annual"
 		};
 	},
 	head() {
@@ -176,17 +224,17 @@ export default {
 				{
 					hid: "description",
 					name: "description",
-					content: "Super simple license options based on the websites you will use, not the features. Grab a license today and keep all the pro features and amazing support for a year."
+					content: "Simple license options for Single Site, 5 Sites, and Unlimited Agency sites. Annual or Lifetime plans with a 7-day free trial and 7-day money-back guarantee."
 				},
 				{
 					hid: "twitter:description",
 					name: "twitter:description",
-					content: "Super simple license options based on the websites you will use, not the features. Grab a license today and keep all the pro features and amazing support for a year."
+					content: "Simple license options for Single Site, 5 Sites, and Unlimited Agency sites. Annual or Lifetime plans with a 7-day free trial and 7-day money-back guarantee."
 				},
 				{
 					hid: "og:description",
 					property: "og:description",
-					content: "Super simple license options based on the websites you will use, not the features. Grab a license today and keep all the pro features and amazing support for a year."
+					content: "Simple license options for Single Site, 5 Sites, and Unlimited Agency sites. Annual or Lifetime plans with a 7-day free trial and 7-day money-back guarantee."
 				}
 			],
 			script: [
@@ -198,6 +246,10 @@ export default {
 		};
 	},
 	mounted() {
+		if (this.$route.query.billing === "lifetime") {
+			this.billingCycle = "lifetime";
+		}
+
 		setTimeout(() => {
 			const fsPopupScript = document.createElement("script");
 			const date = new Date();
@@ -215,17 +267,17 @@ export default {
 						image: "https://www.codekitwp.com/logo.svg"
 					});
 
-					// URL parametresine göre otomatik paket açma
 					const buyParam = this.$route.query.buy;
 					if (buyParam) {
 						const planMap = {
 							unlimited: "unlimited",
 							"single-site": "1",
-							"3-sites": "3"
+							"5-sites": "5",
+							"3-sites": "5"
 						};
 						const licenseType = planMap[buyParam];
 						if (licenseType) {
-							this.openPopup(licenseType);
+							this.openPopup(licenseType, this.$route.query.trial === "true" || this.$route.query.trial === "free");
 						}
 					}
 				})();
@@ -235,18 +287,25 @@ export default {
 		}, 500);
 	},
 	methods: {
-		openPopup(licenseType) {
+		openPopup(licenseType, isTrial = false) {
+			if (!this.handler) {
+				const base = `https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/${licenseType}/`;
+				window.location.href = isTrial ? `${base}?trial=free` : `${base}billing_cycle/${this.billingCycle}/`;
+				return;
+			}
+
 			const checkoutOptions = {
 				name: "CodeKit",
 				licenses: licenseType,
-				// You can consume the response for after purchase logic.
-				purchaseCompleted(response) {
-					// The logic here will be executed immediately after the purchase confirmation.                     // alert(response.user.email);
-				},
-				success(response) {
-					// The logic here will be executed after the customer closes the checkout, after a successful purchase.             // alert(response.user.email);
-				}
+				purchaseCompleted(response) {},
+				success(response) {}
 			};
+
+			if (isTrial) {
+				checkoutOptions.trial = "free";
+			} else {
+				checkoutOptions.billing_cycle = this.billingCycle;
+			}
 
 			const couponCode = this.$route.query.coupon;
 			if (couponCode) {

@@ -2,22 +2,18 @@
 	<main id="refund-policy">
 		<div class="content policy-page">
 			<div class="container pt-6 pb-24 mx-auto md:pt-20">
-				<h1>Refund Policy for PressX Products</h1>
-				<p>We stand behind our plugin’s quality and your satisfaction with it is important to us. If you experience problems with the plugin, we will be happy to provide a full refund within 7 days of the original upgrade date.</p>
+				<h1>Refund Policy for CodeKit</h1>
+				<p>We stand behind CodeKit’s quality and your satisfaction with it is important to us. Every CodeKit PRO purchase is backed by a straightforward <strong>7-day money-back guarantee</strong>.</p>
 
-				<p>Refunds will be offered at our sole discretion and must meet all of the following conditions fully:</p>
+				<p>If you are not satisfied with CodeKit PRO for any reason within 7 days of your original purchase, we will issue a full 100% refund — no complicated hoops required.</p>
 				<ul>
-					<li>You are within the first 7 days of the purchase of the plugin.</li>
-					<li>Your issue(s) derives from not being able to install the plugin properly or get the plugin to perform its basic functions.</li>
-					<li>You have attempted to resolve your issue(s) with our support team by opening a support ticket through the "Contact Us" in the plugin’s admin settings.</li>
-					<li>No refunds will be granted after the first 7 days of the original purchase whatsoever.</li>
-					<li>Refunds will not be granted for missing feature(s). If you are not sure we support a specific feature, please contact us first.</li>
-					<li>Issues caused by conflicts with 3rd party plugins, themes or other software will not provide grounds for a refund.</li>
-					<li>Refunds will not be granted if you simply decide not to use the plugin.</li>
-					<li>By upgrading, you agree to this refund policy and relinquish any rights to subject it to any questions, judgment or legal actions.</li>
+					<li><strong>7-Day Window:</strong> Refund requests must be submitted within 7 calendar days of the original purchase date.</li>
+					<li><strong>Simple Process:</strong> Email us at <a class="font-medium text-red-600 underline" href="mailto:support@codekitwp.com">support@codekitwp.com</a> with your order email or license ID and we will process your full refund promptly.</li>
+					<li><strong>Subscriptions &amp; Renewals:</strong> You can cancel automatic renewals anytime from your <NuxtLink class="font-medium text-red-600 underline" to="/account/">Account</NuxtLink> panel. Your existing published codes continue running safely on your site.</li>
+					<li><strong>After 7 Days:</strong> Refunds are generally not granted after 7 days unless required by applicable consumer law, though we are always happy to help troubleshoot any technical issue via <a class="font-medium text-red-600 underline" href="mailto:support@codekitwp.com">support@codekitwp.com</a>.</li>
 				</ul>
 
-				<p>To submit a refund request, please open a <a class="font-medium text-red-600 underline" href="/support">refund support ticket.</a></p>
+				<p>Need help or want to request a refund? Email <a class="font-medium text-red-600 underline" href="mailto:support@codekitwp.com">support@codekitwp.com</a> or visit our <NuxtLink class="font-medium text-red-600 underline" to="/support/">Support page</NuxtLink>.</p>
 			</div>
 		</div>
 	</main>

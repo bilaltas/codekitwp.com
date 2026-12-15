@@ -7,7 +7,7 @@
 					<div class="p-8 mt-4 rounded-sm bg-dark-50">
 						<h3 class="mb-2 font-semibold text-dark-700 text-[18px] leading-[30px] md:text-[18px] md:leading-[24px]">Do you offer support if I need help?</h3>
 						<div class="text-[18px] leading-[30px] md:text-[16px] md:leading-[24px] text-dark-600">
-							<p>Yes! Top-notch customer support is key for a quality product, so we'll do our very best to resolve any issues you encounter via our <NuxtLink to="/support/" class="text-red-900 underline">support page</NuxtLink>. In fact, our average support response rate is under 4 hours!</p>
+							<p>Yes! Top-notch customer support is key for a quality product. Free users can ask questions on the WordPress.org Support Forum, while PRO customers get priority email support at <a href="mailto:support@codekitwp.com" class="text-red-900 underline">support@codekitwp.com</a> (typical reply within 1 business day).</p>
 						</div>
 					</div>
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
@@ -19,13 +19,13 @@
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
 						<h3 class="mb-2 font-semibold text-dark-700 text-[18px] leading-[30px] md:text-[18px] md:leading-[24px]">Do I get updates for the premium plugin?</h3>
 						<div class="text-[18px] leading-[30px] md:text-[16px] md:leading-[24px] text-dark-600">
-							<p>Yes! Automatic updates to our premium plugin are available free of charge as long as you stay our paying customer. If you cancel your subscription, you'll still be able to use our plugin without updates or support.</p>
+							<p>Yes! Your existing published codes continue running safely on your site even if a subscription lapses. Keeping an active license (or choosing a Lifetime plan) gives you ongoing PRO editing, AI Assistant, updates, and priority email support.</p>
 						</div>
 					</div>
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
 						<h3 class="mb-2 font-semibold text-dark-700 text-[18px] leading-[30px] md:text-[18px] md:leading-[24px]">Can I transfer the license key from one domain to another?</h3>
 						<div class="text-[18px] leading-[30px] md:text-[16px] md:leading-[24px] text-dark-600">
-							<p>Yes. Just deactivate the license from the previous domain and activate them on the new one, either via your WordPress dashboard or your account. For the Unlimite Plan, you can use the same license key for all your sites.</p>
+							<p>Yes. Just deactivate the license from the previous domain and activate it on the new one, either via your WordPress dashboard or your account. For the Unlimited Plan, you can use the same license key for all your sites.</p>
 						</div>
 					</div>
 				</div>
@@ -45,13 +45,13 @@
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
 						<h3 class="mb-2 font-semibold text-dark-700 text-[18px] leading-[30px] md:text-[18px] md:leading-[24px]">Can I cancel my account at any time?</h3>
 						<div class="text-[18px] leading-[30px] md:text-[16px] md:leading-[24px] text-dark-600">
-							<p>Yes, if you ever decide that CodeKit isn't the best plugin for your business, simply cancel your account from your Account panel. You'll still be able to use the plugin without updates or support.</p>
+							<p>Yes, if you ever decide that CodeKit isn't the best plugin for your workflow, simply cancel your subscription from your Account panel. Your existing published codes continue running safely on your site.</p>
 						</div>
 					</div>
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
 						<h3 class="mb-2 font-semibold text-dark-700 text-[18px] leading-[30px] md:text-[18px] md:leading-[24px]">What's the time span for your contracts?</h3>
 						<div class="text-[18px] leading-[30px] md:text-[16px] md:leading-[24px] text-dark-600">
-							<p>All plans are year-to-year.</p>
+							<p>Choose between Annual subscriptions or One-Time Lifetime licenses.</p>
 						</div>
 					</div>
 				</div>
@@ -59,7 +59,7 @@
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
 						<h3 class="mb-2 font-semibold text-dark-700 text-[18px] leading-[30px] md:text-[18px] md:leading-[24px]">Can I try the Pro version before buying?</h3>
 						<div class="text-[18px] leading-[30px] md:text-[16px] md:leading-[24px] text-dark-600">
-							<p>No, but there is a 7-days money back guarantee, so if you are not satisfied with your purchase, you will be refunded in full.</p>
+							<p>Yes! You can start a 7-day free trial of CodeKit PRO right inside the plugin — no credit card required. Plus, every purchase is backed by our 7-day money-back guarantee.</p>
 						</div>
 					</div>
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
@@ -77,7 +77,7 @@
 					<div class="p-6 mt-4 rounded-sm bg-dark-50">
 						<h3 class="mb-2 font-semibold text-dark-700 text-[18px] leading-[30px] md:text-[18px] md:leading-[24px]">Do you offer refunds?</h3>
 						<div class="text-[18px] leading-[30px] md:text-[16px] md:leading-[24px] text-dark-600">
-							<p>Yes we do! We stand behind the quality of our product and will refund 100% of your money if you experience an issue that makes the plugin unusable and we are unable to resolve it.</p>
+							<p>Yes we do! Every CodeKit PRO purchase includes a 7-day money-back guarantee. If you aren't satisfied for any reason within 7 days, email <a href="mailto:support@codekitwp.com" class="text-red-900 underline">support@codekitwp.com</a> for a full refund.</p>
 						</div>
 					</div>
 				</div>

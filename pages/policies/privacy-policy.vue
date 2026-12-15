@@ -2,7 +2,7 @@
 	<main id="privacy-policy">
 		<div class="content policy-page">
 			<div class="container pt-6 pb-24 mx-auto md:pt-20">
-				<h1>Privacy Policy for PressX Products</h1>
+				<h1>Privacy Policy for CodeKit</h1>
 
 				<p>At CodeKitWP, accessible from https://codekitwp.com, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by CodeKitWP and how we use it.</p>
 

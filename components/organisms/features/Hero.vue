@@ -8,9 +8,9 @@
 			</AtomsHeroTitle>
 
 			<AtomsHeroSub>
-				CodeKit is the one and only plugin that provides integrated IDE, supporting wide range of
+				CodeKit is the one and only plugin that provides integrated IDE, supporting a wide range of
 				<br class="hidden md:block" />
-				languages <sup class="mr-1 -ml-1 text-sm font-medium text-red-500">1</sup> and powerful code management interface in the marketplace.
+				languages and a powerful code management interface in the marketplace.
 			</AtomsHeroSub>
 
 			<div class="mt-20 overflow-hidden max-h-80">

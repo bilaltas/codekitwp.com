@@ -35,11 +35,11 @@
 							<td class="h-full px-6 py-8 align-top">
 								<div class="relative table h-full">
 									<p>
-										<span class="text-4xl font-bold text-dark-800">$39</span>
+										<span class="text-4xl font-bold text-dark-800">$49</span>
 
 										<span class="text-base font-medium text-dark-500">/year</span>
 									</p>
-									<p class="mt-4 mb-16 text-[16px] leading-relaxed text-dark-500">Extra Languages, Editor Enhancements, Advanced Code Release Locations, Includes GUI, and much more.</p>
+									<p class="mt-4 mb-16 text-[16px] leading-relaxed text-dark-500">Extra Languages, Editor Enhancements, Advanced Code Release Locations, Includes GUI, AI Assistant &amp; 7-Day Free Trial. Annual or Lifetime.</p>
 									<nuxt-link to="/pricing/" class="absolute bottom-0 flex-grow w-full py-2 text-base font-semibold text-center text-white transition-all bg-red-500 border border-transparent rounded-sm hover:bg-red-700">Buy Pro Now</nuxt-link>
 								</div>
 							</td>
@@ -260,7 +260,7 @@
 							<th class="py-3 pl-6 text-lg font-medium text-left bg-white text-dark-800" colspan="3" scope="colgroup">Support</th>
 						</tr>
 						<tr>
-							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">Email & Support Forum</th>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">WordPress.org Support Forum</th>
 							<td class="px-6 py-5">
 								<AtomsCheckIcon />
 								<span class="sr-only">Included in Free</span>
@@ -271,7 +271,7 @@
 							</td>
 						</tr>
 						<tr>
-							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">Priority Email</th>
+							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">Priority Email Support (support@codekitwp.com)</th>
 							<td class="px-6 py-5">
 								<AtomsMinusIcon />
 								<span class="sr-only">Not included in Free</span>

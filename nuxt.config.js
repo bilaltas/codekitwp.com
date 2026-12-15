@@ -47,12 +47,12 @@ export default {
       {
         hid: 'twitter:image',
         name: 'twitter:image',
-        content: 'https://www.codekitwp.com/codekit-card.png',
+        content: 'https://www.codekitwp.com/images/codekit-card.png',
       },
 
       // Open Graph
       // Test on: https://developers.facebook.com/tools/debug/
-      { hid: 'og:site_name', property: 'og:site_name', content: 'Nuxt' },
+      { hid: 'og:site_name', property: 'og:site_name', content: 'CodeKit' },
       { hid: 'og:type', property: 'og:type', content: 'website' },
       {
         hid: 'og:url',
@@ -77,7 +77,7 @@ export default {
       {
         hid: 'og:image:secure_url',
         property: 'og:image:secure_url',
-        content: 'https://www.codekitwp.com/codekit-card.png',
+        content: 'https://www.codekitwp.com/images/codekit-card.png',
       },
       {
         hid: 'og:image:alt',

@@ -3,10 +3,10 @@
 		<div class="container mx-auto">
 			<div class="mb-10 text-left md:text-center section-title">
 				<AtomsSectionSub>Testimonials</AtomsSectionSub>
-				<AtomsSectionTitle>Trusted by 3000+ WordPress Users</AtomsSectionTitle>
+				<AtomsSectionTitle>Trusted by 7,000+ WordPress Sites</AtomsSectionTitle>
 				<AtomsSectionContent>
-					Since our first release, we’ve listened our users and improved our plugin continuously which brought us <br class="hidden md:block" />
-					more than 3000+ users who think CodeKit is awesome and uncomparable to other plugins.
+					Since our first release, we’ve listened to our users and improved our plugin continuously, growing to <br class="hidden md:block" />
+					over 7,000+ active websites that rely on CodeKit every day.
 				</AtomsSectionContent>
 			</div>
 			<div class="grid grid-cols-1 gap-0 md:gap-5 lg:grid-cols-2">
@@ -49,7 +49,7 @@
 							<img v-lazy-load src="~static/images/avatar-3.png" alt="profile image" class="object-cover w-full h-full" />
 						</div>
 						<div>
-							<p class="text-lg leading-relaxed text-dark-600">This plugin is a must have, it is the best code editor, lets you manage CSS SCSS, JS, PHP…, and presets tabs to manage you responsive code. Time saving, clean editor, looks like simple text inside your WP admin. <strong>Simple and yet most advanced plugin</strong>, indeed! And support is ultra fax and very friendly."</p>
+							<p class="text-lg leading-relaxed text-dark-600">"This plugin is a must have, it is the best code editor, lets you manage CSS SCSS, JS, PHP…, and presets tabs to manage your responsive code. Time saving, clean editor, looks like simple text inside your WP admin. <strong>Simple and yet most advanced plugin</strong>, indeed! And support is ultra fast and very friendly."</p>
 							<div class="mt-6 font-sans text-xs font-bold uppercase text-dark-400">- robin2014</div>
 							<div class="mt-1 font-sans text-xs font-semibold text-dark-400">on WP.ORG</div>
 						</div>
