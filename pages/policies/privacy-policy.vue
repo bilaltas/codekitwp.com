@@ -34,6 +34,10 @@
 					<li>Find and prevent fraud</li>
 				</ul>
 
+				<h2>Payments and Billing</h2>
+
+				<p>We use Freemius, Inc. as our Merchant of Record. When you make a purchase, personal data such as your name, email address, billing details, and transaction information is collected by or shared with Freemius and stored to process payments, manage subscriptions and licenses, and provide billing support. For more information on how Freemius handles your data, please review the <a href="https://freemius.com/privacy/" target="_blank" rel="noopener noreferrer" class="text-red-900 underline">Freemius Privacy Policy</a>.</p>
+
 				<h2>Log Files</h2>
 
 				<p>

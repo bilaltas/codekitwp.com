@@ -7,7 +7,7 @@
 		<NuxtLink class="text-dark-500" to="/policies/tos/" aria-label="Terms of Service">
 			<span class="hidden sm:inline">Terms of Service</span>
 		</NuxtLink>
-		<NuxtLink class="text-dark-500" to="/policies/refund-policy/" aria-label="Terms of Service">
+		<NuxtLink class="text-dark-500" to="/policies/refund-policy/" aria-label="Refund Policy">
 			<span class="hidden sm:inline">Refund Policy</span>
 		</NuxtLink>
 	</nav>

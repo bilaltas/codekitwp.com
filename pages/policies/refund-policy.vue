@@ -27,7 +27,7 @@
 export default {
 	head() {
 		return {
-			title: "Refound Policy"
+			title: "Refund Policy"
 		};
 	}
 };

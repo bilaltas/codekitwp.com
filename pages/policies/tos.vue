@@ -48,7 +48,11 @@
 
 					<p>Please read our <NuxtLink to="/policies/privacy-policy/" class="text-red-900 underline">Privacy Policy</NuxtLink>.</p>
 
-					<h2>9. Governing Law</h2>
+					<h2>9. Payments and Billing</h2>
+
+					<p>Purchases are handled by Freemius, Inc., our Merchant of Record, which manages payment processing, billing, and applicable sales taxes. Purchases are also subject to the Freemius terms presented at checkout. We remain responsible for providing the product and product support under these Terms.</p>
+
+					<h2>10. Governing Law</h2>
 
 					<p>Any claim related to PressX's Website shall be governed by the laws of tr without regards to its conflict of law provisions.</p>
 				</div>
