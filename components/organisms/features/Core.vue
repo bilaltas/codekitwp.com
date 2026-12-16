@@ -86,15 +86,15 @@
 					v-for="(shot, index) in screenshots"
 					:key="shot.src"
 					type="button"
-					class="overflow-hidden text-left transition-all rounded-sm cursor-pointer image-box h-54 screenshot group hover:border-red-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-red-500"
+					class="flex flex-col h-full overflow-hidden text-left transition-all rounded-sm cursor-pointer image-box screenshot group hover:border-red-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-red-500"
 					:aria-label="'Inspect screenshot: ' + shot.caption"
 					@click="openLightbox(index)"
 				>
-					<div class="relative overflow-hidden rounded-sm">
+					<div class="relative w-full h-48 sm:h-52 overflow-hidden rounded-sm bg-dark-50 border border-dark-100">
 						<img
 							:src="shot.thumb"
 							:alt="shot.alt"
-							class="w-full transition-transform duration-200 transform group-hover:scale-[1.02]"
+							class="w-full h-full object-cover object-top transition-transform duration-200 transform group-hover:scale-[1.02]"
 						/>
 						<span class="lightbox-zoom-badge" aria-hidden="true">
 							<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

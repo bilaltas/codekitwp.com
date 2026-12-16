@@ -229,7 +229,8 @@
 
 				<div class="max-w-3xl p-5 mx-auto mt-6 text-center border rounded-sm bg-dark-50 border-dark-200">
 					<p class="text-sm text-dark-700">
-						<strong>7-Day Free Trial (No Credit Card Required)</strong> &bull; <strong>7-Day Money-Back Guarantee</strong> &bull; Existing active subscribers keep their legacy renewal price automatically.
+						<strong>7-Day Free Trial (No Credit Card Required)</strong> &bull; <strong>7-Day Money-Back Guarantee</strong>
+						<span class="block mt-1 text-dark-500">Existing active subscribers keep their legacy renewal price automatically.</span>
 					</p>
 				</div>
 			</div>
