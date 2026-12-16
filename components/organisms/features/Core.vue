@@ -65,7 +65,7 @@
 							</svg>
 							Customizable IDE
 						</h4>
-						<p class="mt-2 text-[18px] leading-relaxed text-dark-600">We all know that developers are loyal to their IDE’s because all of the extensions, the interface, the colors and even typography. With CodeKit, you can customize your integrated IDE easily and make it more like your local IDE.</p>
+						<p class="mt-2 text-[18px] leading-relaxed text-dark-600">Customize your integrated IDE with Code Folding, Smart Autocomplete Hints (CSS, SCSS, JS, HTML &amp; WordPress PHP), Auto-Closing Tags, Emmet abbreviations, themes, and typography to match your local workflow.</p>
 					</div>
 
 					<div class="my-10 text-white feature-block">

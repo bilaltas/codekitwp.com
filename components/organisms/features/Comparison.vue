@@ -168,8 +168,8 @@
 						<tr>
 							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">Editor Code Folding</th>
 							<td class="px-6 py-5">
-								<AtomsMinusIcon />
-								<span class="sr-only">Not included in Free</span>
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in Free</span>
 							</td>
 							<td class="px-6 py-5">
 								<AtomsCheckIcon />
@@ -201,8 +201,8 @@
 						<tr>
 							<th class="px-6 py-5 text-base font-medium text-left text-dark-500" scope="row">Editor Code Hints</th>
 							<td class="px-6 py-5">
-								<AtomsMinusIcon />
-								<span class="sr-only">Not included in Free</span>
+								<AtomsCheckIcon />
+								<span class="sr-only">Included in Free</span>
 							</td>
 							<td class="px-6 py-5">
 								<AtomsCheckIcon />

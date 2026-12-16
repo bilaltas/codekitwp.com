@@ -111,9 +111,9 @@
 								<path d="M9.09009 8.99959C9.32519 8.33126 9.78924 7.7677 10.4 7.40873C11.0108 7.04975 11.729 6.91853 12.4273 7.0383C13.1255 7.15808 13.7589 7.52112 14.2152 8.06312C14.6714 8.60512 14.9211 9.29112 14.9201 9.99959C14.9201 11.9996 11.9201 12.9996 11.9201 12.9996" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 								<path d="M12 17H12.01" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 							</svg>
-							Code Hints, Folding &amp; Groups
+							Code Groups &amp; Organization
 						</h4>
-						<p class="mt-2 text-[18px] leading-relaxed text-dark-300">Organize your code snippets into hierarchical groups, fold large blocks, and get autocomplete hints while you develop — built for developers who hate spaghetti code.</p>
+						<p class="mt-2 text-[18px] leading-relaxed text-dark-300">Organize your code snippets into hierarchical groups and combine reusable snippets or external CDN libraries cleanly with Custom Code Includes — built for developers who hate spaghetti code.</p>
 					</div>
 				</div>
 			</div>
