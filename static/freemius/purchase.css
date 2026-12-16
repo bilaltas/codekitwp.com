@@ -122,3 +122,15 @@
 	--fs-ds-theme-footer-control-border-hover: #6b7280;
 	--fs-ds-theme-footer-control-border-focus: #ef4444;
 }
+
+/* Hide redundant "Billing information" heading & sole "Card" chooser when only 1 payment method exists */
+#billing_details:has(.fs-payment-method-chooser__list > .fs-payment-method-chooser__list-item:only-child) > .billing-details__header:not(:has(.billing-details__trial-tooltip)),
+#billing_details fs-payment-method-chooser:has(.fs-payment-method-chooser__list > .fs-payment-method-chooser__list-item:only-child) {
+	display: none;
+}
+
+/* Prevent narrow card labels ("Security code") from truncating in dialog mode */
+.fs-input-container__label-text {
+	font-size: 14px;
+	font-weight: 600;
+}
