@@ -1,0 +1,249 @@
+/**
+ * CodeKit Customer Portal Custom Stylesheet
+ * Applied by Freemius Customer Portal (customers.freemius.com & users.freemius.com).
+ */
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Regular.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Medium.woff2") format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Bold.woff2") format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Bold.woff2") format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root {
+	/* Brand & Action Colors */
+	--fs-ds-theme-primary: #dc2626;
+	--fs-ds-theme-accent: #fee2e2;
+	--fs-ds-theme-warn: #b91c1c;
+	--fs-ds-theme-primary-button-background: #dc2626;
+	--fs-ds-theme-primary-button: #ffffff;
+	--fs-ds-theme-button-background: #f3f4f6;
+	--fs-ds-theme-disabled-button-background: #e5e7eb;
+	--fs-ds-theme-disabled-button: #9ca3af;
+	--fs-ds-theme-warn-button-background: #fee2e2;
+	--fs-ds-theme-discount-badge-background: #dc2626;
+	--fs-ds-theme-discount-badge-text: #ffffff;
+
+	/* Surfaces & Borders */
+	--fs-ds-theme-background: #f9fafb;
+	--fs-ds-theme-toolbar-background: #ffffff;
+	--fs-ds-theme-content-background: #ffffff;
+	--fs-ds-theme-hover-background: #f9fafb;
+	--fs-ds-theme-link-hover-background: rgba(20, 20, 20, 0.06);
+	--fs-ds-theme-logo-background: #ffffff;
+	--fs-ds-theme-footer-background: #ffffff;
+	--fs-ds-theme-heading-background: #f9fafb;
+	--fs-ds-theme-table-row-background: #fef2f2;
+	--fs-ds-theme-border: #e5e7eb;
+	--fs-ds-theme-account-deletion-border: #d1d5db;
+	--fs-ds-theme-table-row-border: #e5e7eb;
+
+	/* Typography & Ink */
+	--fs-ds-typography-font-family: "Graphik", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	--fs-ds-typography-font-family-freemius: "Graphik", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	--fs-ds-theme-primary-text: #141414;
+	--fs-ds-theme-foreground: #374151;
+	--fs-ds-theme-logo-foreground: #141414;
+	--fs-ds-theme-secondary-text: #6b7280;
+	--fs-ds-theme-footer-text: #6b7280;
+	--fs-ds-theme-input-text: #374151;
+	--fs-ds-theme-login-form-link-text: #dc2626;
+
+	/* Form Controls, Status Badges & Callouts */
+	--fs-ds-theme-form-required-field: #dc2626;
+	--fs-ds-theme-form-underline-field: #d1d5db;
+	--fs-ds-theme-form-checkbox-hover: #141414;
+	--fs-ds-theme-form-toggle-slide: #9ca3af;
+	--fs-ds-theme-label-success: #0d9488;
+	--fs-ds-theme-label-failure: #dc2626;
+	--fs-ds-theme-label-info: #1f2937;
+	--fs-ds-theme-label-warn: #d97706;
+	--fs-ds-theme-label-input: #6b7280;
+	--fs-ds-theme-label-accent-background: #ccfbf1;
+	--fs-ds-theme-chip-default: #f3f4f6;
+	--fs-ds-theme-chip-active: #ccfbf1;
+	--fs-ds-theme-chip-pending: #fef3c7;
+	--fs-ds-theme-chip-rejected: #fee2e2;
+	--fs-ds-theme-code-snippet-background: #141414;
+	--fs-ds-theme-code-snippet-text: #f9fafb;
+	--fs-ds-theme-inline-code-background: #f3f4f6;
+	--fs-ds-theme-inline-code-text: #141414;
+	--fs-ds-theme-code-background: #fef2f2;
+	--fs-ds-theme-code: #b91c1c;
+	--fs-ds-theme-warn-background: #fef2f2;
+	--fs-ds-theme-warning-text: #b91c1c;
+	--fs-ds-theme-callout-border: #d1d5db;
+	--fs-ds-theme-callout-background: #f9fafb;
+	--fs-ds-theme-callout-tip-border: #dc2626;
+	--fs-ds-theme-callout-tip-background: #fef2f2;
+
+	/* Shape */
+	--fs-ds-appearance-border-radius: 4px;
+}
+
+/* Base typography (never override .material-icons or fs-icon font families) */
+body,
+.mat-typography,
+.mat-button,
+.mat-raised-button,
+.mat-flat-button,
+.mat-stroked-button,
+.mat-input-element,
+.mat-form-field,
+.mat-select,
+.mat-option,
+.mat-tab-label,
+.mat-table {
+	font-family: "Graphik", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+	background-color: #f9fafb;
+	color: #141414;
+}
+
+/* Login card polish */
+#login #form,
+.login-container mat-card {
+	border: 1px solid #e5e7eb;
+	border-radius: 6px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* Primary & Accent buttons (legacy users.freemius.com + Material overrides) */
+.mat-raised-button.mat-primary,
+.mat-flat-button.mat-primary,
+.mat-button.mat-primary:not(.mat-small),
+.mat-fab.mat-primary,
+.mat-mini-fab.mat-primary {
+	background-color: #dc2626 !important;
+	color: #ffffff !important;
+	border-radius: 4px !important;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+	transition: background-color 0.15s ease;
+}
+
+.mat-raised-button.mat-primary:hover:not([disabled]),
+.mat-flat-button.mat-primary:hover:not([disabled]),
+.mat-button.mat-primary:not(.mat-small):hover:not([disabled]),
+.mat-fab.mat-primary:hover:not([disabled]),
+.mat-mini-fab.mat-primary:hover:not([disabled]) {
+	background-color: #b91c1c !important;
+}
+
+.mat-button.mat-primary.mat-small,
+.mat-stroked-button.mat-primary,
+.mat-icon-button.mat-primary {
+	color: #dc2626 !important;
+}
+
+.mat-button.mat-primary-inverse:not(.mat-small) {
+	color: #dc2626 !important;
+	background-color: #ffffff !important;
+}
+
+/* Links */
+a:not(mat-button):not(.mat-button):not(mat-raised-button):not(.mat-raised-button),
+a:not(mat-button):not(.mat-button):not(mat-raised-button):not(.mat-raised-button):link {
+	color: #dc2626;
+}
+
+a:not(mat-button):not(.mat-button):not(mat-raised-button):not(.mat-raised-button):hover,
+a:not(mat-button):not(.mat-button):not(mat-raised-button):not(.mat-raised-button):focus,
+a:not(mat-button):not(.mat-button):not(mat-raised-button):not(.mat-raised-button):visited {
+	color: #b91c1c;
+}
+
+/* Form focus, checkboxes, radios, toggles, progress & tabs */
+.mat-focused .mat-form-field-label,
+.mat-form-field.mat-focused.mat-primary .mat-select-arrow,
+.mat-primary .mat-option.mat-selected:not(.mat-option-disabled),
+.mat-datepicker-toggle-active,
+.mat-icon.mat-primary,
+.mat-tab-label.mat-tab-label-active .mat-tab-label-content {
+	color: #dc2626 !important;
+}
+
+.mat-input-element {
+	caret-color: #dc2626 !important;
+}
+
+.mat-form-field-ripple,
+.mat-checkbox-checked.mat-primary .mat-checkbox-background,
+.mat-checkbox-indeterminate.mat-primary .mat-checkbox-background,
+.mat-radio-button.mat-primary .mat-radio-inner-circle,
+.mat-slide-toggle.mat-primary.mat-checked:not(.mat-disabled) .mat-slide-toggle-thumb,
+.mat-tab-group.mat-primary .mat-ink-bar,
+.mat-tab-nav-bar.mat-primary .mat-ink-bar,
+.mat-progress-bar-fill::after,
+.mat-step-header .mat-step-icon,
+.mat-chip.mat-chip-selected.mat-primary {
+	background-color: #dc2626 !important;
+}
+
+.mat-radio-button.mat-primary.mat-radio-checked .mat-radio-outer-circle {
+	border-color: #dc2626 !important;
+}
+
+.mat-progress-spinner circle,
+.mat-spinner circle {
+	stroke: #dc2626 !important;
+}
+
+.mat-toolbar.mat-primary {
+	background-color: #141414 !important;
+	color: #ffffff !important;
+}
+
+/* Subtle row, option & menu hover states */
+.mat-row:hover,
+.mat-option:focus:not(.mat-option-disabled),
+.mat-option:hover:not(.mat-option-disabled),
+.mat-option.mat-active,
+.mat-list-option:hover,
+.mat-list-option.mat-list-item-focus,
+.mat-nav-list .mat-list-item:hover,
+.mat-nav-list .mat-list-item.mat-list-item-focus,
+.mat-menu-item:hover:not([disabled]) {
+	background-color: #f9fafb !important;
+}
+
+.mat-option.mat-selected:not(.mat-option-multiple):not(.mat-option-disabled) {
+	background-color: #fef2f2 !important;
+}
+
+/* Labels, badges & callouts */
+span.label.label-plugin {
+	background-color: #dc2626 !important;
+}
+
+.callout-blue,
+.callout-tip {
+	border-left-color: #dc2626 !important;
+	background-color: #fef2f2 !important;
+}

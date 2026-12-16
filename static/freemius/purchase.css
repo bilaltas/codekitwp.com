@@ -1,0 +1,124 @@
+/**
+ * CodeKit Custom Checkout Stylesheet
+ * Loaded by Freemius Checkout across codekitwp.com/pricing, direct checkout links,
+ * and WordPress admin in-dashboard upgrade modals (.dashboard-mode).
+ */
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Regular.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Medium.woff2") format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Bold.woff2") format("woff2");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Graphik";
+	src: url("https://www.codekitwp.com/freemius/fonts/Graphik-Bold.woff2") format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root,
+.dashboard-mode {
+	/* Typography */
+	--fs-ds-typography-font-base: "Graphik", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+
+	/* Shape & Radii (consistent with CodeKit 4px buttons / clean cards) */
+	--fs-ds-appearance-border-radius: 4px;
+	--fs-ds-appearance-border-radius-sm: 4px;
+	--fs-ds-appearance-border-radius-lg: 8px;
+
+	/* Neutrals (CodeKit charcoal & cool gray scale) */
+	--fs-ds-neutral-10: #f9fafb;
+	--fs-ds-neutral-50: #f3f4f6;
+	--fs-ds-neutral-100: #f3f4f6;
+	--fs-ds-neutral-200: #e5e7eb;
+	--fs-ds-neutral-300: #d1d5db;
+	--fs-ds-neutral-400: #9ca3af;
+	--fs-ds-neutral-500: #6b7280;
+	--fs-ds-neutral-600: #4b5563;
+	--fs-ds-neutral-700: #374151;
+	--fs-ds-neutral-800: #1f2937;
+	--fs-ds-neutral-900: #141414;
+	--fs-ds-neutral-900-fade-60: rgba(20, 20, 20, 0.6);
+	--fs-ds-neutral-900-fade-92: rgba(20, 20, 20, 0.08);
+
+	/* Map Accent Palette Tokens to CodeKit Red */
+	--fs-ds-blue-10: #fef2f2;
+	--fs-ds-blue-50: #fee2e2;
+	--fs-ds-blue-100: #fee2e2;
+	--fs-ds-blue-200: #fca5a5;
+	--fs-ds-blue-300: #f87171;
+	--fs-ds-blue-400: #ef4444;
+	--fs-ds-blue-500: #dc2626;
+	--fs-ds-blue-600: #b91c1c;
+	--fs-ds-blue-700: #991b1b;
+
+	/* Primary Theme Colors */
+	--fs-ds-theme-primary-accent-color: #dc2626;
+	--fs-ds-theme-primary-accent-color-hover: #b91c1c;
+	--fs-ds-theme-primary-green-color: #0d9488;
+	--fs-ds-theme-primary-red-color: #991b1b;
+	--fs-ds-theme-error-color: #991b1b;
+	--fs-ds-theme-success-color: #0d9488;
+	--fs-ds-theme-primary-yellow-color: #d97706;
+	--fs-ds-theme-warn-color: #d97706;
+	--fs-ds-theme-review-star-color: #f59e0b;
+
+	/* Surfaces & Text */
+	--fs-ds-theme-background-color: #ffffff;
+	--fs-ds-theme-background-shade: #f9fafb;
+	--fs-ds-theme-background-accented: #f3f4f6;
+	--fs-ds-theme-background-dark: #1f2937;
+	--fs-ds-theme-background-darkest: #141414;
+	--fs-ds-theme-text-color: #141414;
+	--fs-ds-theme-heading-text-color: #141414;
+	--fs-ds-theme-muted-text-color: #4b5563;
+	--fs-ds-theme-dark-background-text-color: #ffffff;
+	--fs-ds-theme-dark-background-muted-text-color: #d1d5db;
+
+	/* Form Controls & Borders */
+	--fs-ds-theme-control-border-color: #d1d5db;
+	--fs-ds-theme-control-border-hover-color: #9ca3af;
+	--fs-ds-theme-control-border-active-color: #dc2626;
+	--fs-ds-theme-control-placeholder-color: #9ca3af;
+	--fs-ds-theme-control-background-color: #ffffff;
+	--fs-ds-theme-control-text-color: #141414;
+
+	/* Order Summary, Badges & Notices */
+	--fs-ds-theme-cart-header-background-color: #f9fafb;
+	--fs-ds-theme-cart-header-border-color: #e5e7eb;
+	--fs-ds-theme-cart-header-footer-background-color: #f3f4f6;
+	--fs-ds-theme-cart-header-product-image-background-color: transparent;
+	--fs-ds-theme-badge-background-color: #f3f4f6;
+	--fs-ds-theme-badge-color: #374151;
+	--fs-ds-theme-notice-info-background: #fef2f2;
+	--fs-ds-theme-notice-info-border: #dc2626;
+	--fs-ds-theme-notice-info-color: #991b1b;
+
+	/* Footer (CodeKit Dark #141414) */
+	--fs-ds-theme-footer-background-color: #141414;
+	--fs-ds-theme-footer-text-color: #d1d5db;
+	--fs-ds-theme-footer-link-color: #fca5a5;
+	--fs-ds-theme-footer-control-border: #374151;
+	--fs-ds-theme-footer-control-border-hover: #6b7280;
+	--fs-ds-theme-footer-control-border-focus: #ef4444;
+}

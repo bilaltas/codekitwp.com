@@ -287,7 +287,7 @@ export default {
 			const cacheKiller = date.getFullYear() + "-" + date.getMonth() + "-" + date.getDate() + " " + date.getHours();
 
 			fsPopupScript.type = "text/javascript";
-			fsPopupScript.src = "//checkout.freemius.com/checkout.min.js?ck=" + cacheKiller;
+			fsPopupScript.src = "https://checkout.freemius.com/checkout.min.js?ck=" + cacheKiller;
 			fsPopupScript.onload = () => {
 				(() => {
 					// eslint-disable-next-line

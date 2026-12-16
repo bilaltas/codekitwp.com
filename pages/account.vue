@@ -25,7 +25,7 @@
 
 					<div v-if="slowLoad" class="pt-4 mt-6 text-xs border-t text-dark-500 border-dark-100 space-y-3">
 						<p>
-							Taking longer than usual? An ad blocker or privacy extension may block <code>users.freemius.com</code>. Allow it for this page or email
+							Taking longer than usual? An ad blocker or privacy extension may block <code>customers.freemius.com</code>. Allow it for this page or email
 							<a href="mailto:support@codekitwp.com" class="font-medium text-red-500 hover:underline">support@codekitwp.com</a>.
 						</p>
 						<button
@@ -165,7 +165,7 @@ export default {
 			const cacheKiller = date.getFullYear() + "-" + date.getMonth() + "-" + date.getDate() + " " + date.getHours();
 
 			userDashboardScript.type = "text/javascript";
-			userDashboardScript.src = "https://users.freemius.com/dashboard.js?ck=" + cacheKiller;
+			userDashboardScript.src = "https://customers.freemius.com/dashboard.js?ck=" + cacheKiller;
 			userDashboardScript.onload = () => {
 				this.initPortal();
 			};
