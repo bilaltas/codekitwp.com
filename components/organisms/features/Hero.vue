@@ -14,7 +14,7 @@
 			</AtomsHeroSub>
 
 			<div class="mt-20 overflow-hidden max-h-80">
-				<img src="~static/images/cc-hero.png" alt="Codekit Editor Screen" />
+				<img src="~static/images/cc-hero.png" alt="Codekit Editor Screen" class="w-full rounded-t-lg shadow-xl" />
 			</div>
 		</div>
 	</section>

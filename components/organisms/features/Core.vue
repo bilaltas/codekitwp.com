@@ -80,43 +80,311 @@
 					</div>
 				</div>
 			</div>
+
 			<div class="grid grid-cols-1 gap-6 mt-6 md:grid-cols-3 screenshots">
-				<a href="/images/screenshot-1.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-1.png" alt="CodeKit All Codes overview screen" />
-					<span>All Codes &amp; quick shortcode copy</span>
-				</a>
-				<a href="/images/screenshot-2.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-2.png" alt="CodeKit IDE code editor and breakpoint tabs" />
-					<span>IDE code editor &amp; breakpoint tabs</span>
-				</a>
-				<a href="/images/screenshot-3.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-3.png" alt="CodeKit Smart Conditional Logic builder" />
-					<span>Smart Conditional Logic builder</span>
-				</a>
-				<a href="/images/screenshot-4.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-4.png" alt="CodeKit Shortcode and WooCommerce Auto-Insert placement" />
-					<span>Shortcode &amp; WooCommerce Auto-Insert</span>
-				</a>
-				<a href="/images/screenshot-5.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-5.png" alt="CodeKit Code Revisions and Side-by-Side Diff viewer" />
-					<span>Code Revisions &amp; side-by-side diff</span>
-				</a>
-				<a href="/images/screenshot-6.png" target="_blank" class="overflow-hidden rounded-sm image-box h-54 screenshot">
-					<img src="~static/images/screenshot-6.png" alt="CodeKit 90-Template Snippet Library" />
-					<span>90-Template Snippet Library</span>
-				</a>
+				<button
+					v-for="(shot, index) in screenshots"
+					:key="shot.src"
+					type="button"
+					class="overflow-hidden text-left transition-all rounded-sm cursor-pointer image-box h-54 screenshot group hover:border-red-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-red-500"
+					:aria-label="'Inspect screenshot: ' + shot.caption"
+					@click="openLightbox(index)"
+				>
+					<div class="relative overflow-hidden rounded-sm">
+						<img
+							:src="shot.thumb"
+							:alt="shot.alt"
+							class="w-full transition-transform duration-200 transform group-hover:scale-[1.02]"
+						/>
+						<span class="lightbox-zoom-badge" aria-hidden="true">
+							<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="11" cy="11" r="8" />
+								<line x1="21" y1="21" x2="16.65" y2="16.65" />
+								<line x1="11" y1="8" x2="11" y2="14" />
+								<line x1="8" y1="11" x2="14" y2="11" />
+							</svg>
+						</span>
+					</div>
+					<span class="caption-label">{{ shot.caption }}</span>
+				</button>
 			</div>
 		</div>
+
+		<dialog
+			ref="lightboxDialog"
+			closedby="any"
+			aria-labelledby="lightbox-caption"
+			class="lightbox-dialog"
+			@keydown="onLightboxKeydown"
+			@close="onLightboxClose"
+		>
+			<div v-if="activeShot" class="w-full bg-dark-950 text-white rounded-lg shadow-2xl border border-white border-opacity-10 overflow-hidden">
+				<div class="flex items-center justify-between gap-4 px-4 py-3 border-b border-white border-opacity-10">
+					<h1 id="lightbox-caption" class="text-sm font-medium text-gray-100 sm:text-base m-0">
+						{{ activeShot.caption }}
+					</h1>
+					<div class="flex items-center gap-3 shrink-0">
+						<span class="text-xs font-medium text-gray-400 tabular-nums">
+							{{ activeIndex + 1 }} / {{ screenshots.length }}
+						</span>
+						<button
+							type="button"
+							autofocus
+							aria-label="Close gallery"
+							class="flex items-center justify-center w-8 h-8 text-xl leading-none text-gray-300 transition rounded hover:text-white hover:bg-white hover:bg-opacity-10 focus:outline-none focus:ring-2 focus:ring-red-500"
+							@click="closeLightbox"
+						>
+							&times;
+						</button>
+					</div>
+				</div>
+
+				<div class="relative flex items-center justify-center bg-black p-2 sm:p-4">
+					<button
+						type="button"
+						aria-label="Previous screenshot"
+						class="lightbox-nav lightbox-prev"
+						@click="prevShot"
+					>
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+							<polyline points="15 18 9 12 15 6" />
+						</svg>
+					</button>
+
+					<img
+						:src="activeShot.src"
+						:alt="activeShot.alt"
+						class="block max-w-full max-h-[76vh] w-auto h-auto mx-auto rounded shadow-lg select-none"
+					/>
+
+					<button
+						type="button"
+						aria-label="Next screenshot"
+						class="lightbox-nav lightbox-next"
+						@click="nextShot"
+					>
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+							<polyline points="9 18 15 12 9 6" />
+						</svg>
+					</button>
+				</div>
+			</div>
+		</dialog>
 	</section>
 </template>
+
+<script>
+export default {
+	data() {
+		return {
+			activeIndex: null,
+			pressedOutside: false,
+			screenshots: [
+				{
+					thumb: require("~/static/images/screenshot-1.png"),
+					src: "/images/screenshot-1.png",
+					alt: "CodeKit All Codes overview screen",
+					caption: "All Codes & quick shortcode copy"
+				},
+				{
+					thumb: require("~/static/images/screenshot-2.png"),
+					src: "/images/screenshot-2.png",
+					alt: "CodeKit IDE code editor and breakpoint tabs",
+					caption: "IDE code editor & breakpoint tabs"
+				},
+				{
+					thumb: require("~/static/images/screenshot-3.png"),
+					src: "/images/screenshot-3.png",
+					alt: "CodeKit Smart Conditional Logic builder",
+					caption: "Smart Conditional Logic builder"
+				},
+				{
+					thumb: require("~/static/images/screenshot-4.png"),
+					src: "/images/screenshot-4.png",
+					alt: "CodeKit Shortcode and WooCommerce Auto-Insert placement",
+					caption: "Shortcode & WooCommerce Auto-Insert"
+				},
+				{
+					thumb: require("~/static/images/screenshot-5.png"),
+					src: "/images/screenshot-5.png",
+					alt: "CodeKit Code Revisions and Side-by-Side Diff viewer",
+					caption: "Code Revisions & side-by-side diff"
+				},
+				{
+					thumb: require("~/static/images/screenshot-6.png"),
+					src: "/images/screenshot-6.png",
+					alt: "CodeKit 90-Template Snippet Library",
+					caption: "90-Template Snippet Library"
+				}
+			]
+		};
+	},
+	computed: {
+		activeShot() {
+			if (this.activeIndex === null) return null;
+			return this.screenshots[this.activeIndex] || null;
+		}
+	},
+	mounted() {
+		const dialog = this.$refs.lightboxDialog;
+		if (!dialog || typeof HTMLDialogElement === "undefined") return;
+		if (!("closedBy" in HTMLDialogElement.prototype)) {
+			dialog.addEventListener("pointerdown", this.handleFallbackPointerDown);
+			dialog.addEventListener("pointerup", this.handleFallbackPointerUp);
+		}
+	},
+	beforeDestroy() {
+		const dialog = this.$refs.lightboxDialog;
+		if (!dialog) return;
+		dialog.removeEventListener("pointerdown", this.handleFallbackPointerDown);
+		dialog.removeEventListener("pointerup", this.handleFallbackPointerUp);
+	},
+	methods: {
+		openLightbox(index) {
+			this.activeIndex = index;
+			const dialog = this.$refs.lightboxDialog;
+			if (!dialog) return;
+			if (typeof dialog.showModal === "function" && !dialog.open) {
+				dialog.showModal();
+			}
+		},
+		closeLightbox() {
+			const dialog = this.$refs.lightboxDialog;
+			if (dialog && dialog.open) {
+				dialog.close();
+			} else {
+				this.activeIndex = null;
+			}
+		},
+		onLightboxClose() {
+			this.activeIndex = null;
+		},
+		prevShot() {
+			if (this.activeIndex === null) return;
+			this.activeIndex = (this.activeIndex - 1 + this.screenshots.length) % this.screenshots.length;
+		},
+		nextShot() {
+			if (this.activeIndex === null) return;
+			this.activeIndex = (this.activeIndex + 1) % this.screenshots.length;
+		},
+		onLightboxKeydown(event) {
+			if (event.key === "ArrowLeft") {
+				event.preventDefault();
+				this.prevShot();
+			} else if (event.key === "ArrowRight") {
+				event.preventDefault();
+				this.nextShot();
+			}
+		},
+		isOutsideDialog(event, dialog) {
+			const r = dialog.getBoundingClientRect();
+			return event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom;
+		},
+		handleFallbackPointerDown(event) {
+			const dialog = this.$refs.lightboxDialog;
+			if (!dialog) return;
+			this.pressedOutside = this.isOutsideDialog(event, dialog);
+		},
+		handleFallbackPointerUp(event) {
+			const dialog = this.$refs.lightboxDialog;
+			if (!dialog) return;
+			if (this.pressedOutside && this.isOutsideDialog(event, dialog)) {
+				this.closeLightbox();
+			}
+			this.pressedOutside = false;
+		}
+	}
+};
+</script>
 
 <style lang="scss" scoped>
 .screenshots {
 	.screenshot {
 		@apply bg-white rounded-sm p-3 border border-dark-100 text-center;
 	}
-	span {
+	.caption-label {
 		@apply text-sm text-dark-500 flex mt-3 italic justify-center;
 	}
+	.lightbox-zoom-badge {
+		position: absolute;
+		right: 8px;
+		bottom: 8px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 28px;
+		height: 28px;
+		border-radius: 9999px;
+		background: rgba(15, 23, 42, 0.72);
+		color: #ffffff;
+		opacity: 0;
+		transition: opacity 0.15s ease;
+	}
+	.screenshot:hover .lightbox-zoom-badge,
+	.screenshot:focus-visible .lightbox-zoom-badge {
+		opacity: 1;
+	}
+}
+
+dialog.lightbox-dialog {
+	padding: 0;
+	border: none;
+	background: transparent;
+	width: min(94vw, 1140px);
+	max-width: min(94vw, 1140px);
+	max-height: 92vh;
+	margin: auto;
+	overflow: visible;
+}
+
+dialog.lightbox-dialog[open] {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+dialog.lightbox-dialog:modal {
+	overscroll-behavior: contain;
+}
+
+dialog.lightbox-dialog::backdrop {
+	background-color: rgba(12, 12, 12, 0.88);
+	backdrop-filter: blur(4px);
+	overflow: hidden;
+	overscroll-behavior: contain;
+}
+
+.lightbox-nav {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 2;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 9999px;
+	background: rgba(15, 23, 42, 0.78);
+	color: #ffffff;
+	border: 1px solid rgba(255, 255, 255, 0.16);
+	transition: background-color 0.15s ease, transform 0.15s ease;
+
+	&:hover {
+		background: rgba(219, 64, 64, 0.92);
+	}
+	&:focus-visible {
+		outline: 2px solid #db4040;
+		outline-offset: 2px;
+	}
+}
+
+.lightbox-prev {
+	left: 12px;
+}
+
+.lightbox-next {
+	right: 12px;
 }
 </style>

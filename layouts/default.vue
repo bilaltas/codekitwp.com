@@ -17,7 +17,7 @@ body {
 }
 
 .container {
-	@apply mx-auto px-5 lg:px-0;
+	@apply mx-auto px-5 sm:px-6 lg:px-8;
 }
 
 html {
