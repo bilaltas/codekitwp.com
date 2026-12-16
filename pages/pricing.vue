@@ -76,7 +76,7 @@
 							</div>
 						</dl>
 						<a
-							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/1/billing_cycle/' + billingCycle + '/'"
+							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/1/?billing_cycle=' + billingCycle"
 							class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all rounded-sm bg-dark-400 sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none"
 							@click.prevent="openPopup('1')"
 						>Get this package</a>
@@ -130,7 +130,7 @@
 							</div>
 						</dl>
 						<a
-							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/5/billing_cycle/' + billingCycle + '/'"
+							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/5/?billing_cycle=' + billingCycle"
 							class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all rounded-sm bg-dark-400 sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none"
 							@click.prevent="openPopup('5')"
 						>Get this package</a>
@@ -185,7 +185,7 @@
 							</div>
 						</dl>
 						<a
-							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/unlimited/billing_cycle/' + billingCycle + '/'"
+							:href="'https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/unlimited/?billing_cycle=' + billingCycle"
 							class="block p-3 mx-auto mt-8 text-base font-semibold text-center text-white transition-all bg-red-500 rounded-sm sm:mt-10 lg:mt-12 w-60 hover:bg-dark-800 focus:outline-none"
 							@click.prevent="openPopup('unlimited')"
 						>Get this package</a>
@@ -282,47 +282,45 @@ export default {
 			this.billingCycle = "lifetime";
 		}
 
-		setTimeout(() => {
-			const fsPopupScript = document.createElement("script");
-			const date = new Date();
-			const cacheKiller = date.getFullYear() + "-" + date.getMonth() + "-" + date.getDate() + " " + date.getHours();
+		const fsPopupScript = document.createElement("script");
+		const date = new Date();
+		const cacheKiller = date.getFullYear() + "-" + date.getMonth() + "-" + date.getDate() + " " + date.getHours();
 
-			fsPopupScript.type = "text/javascript";
-			fsPopupScript.src = "https://checkout.freemius.com/checkout.min.js?ck=" + cacheKiller;
-			fsPopupScript.onload = () => {
-				(() => {
-					// eslint-disable-next-line
-					this.handler = FS.Checkout.configure({
-						plugin_id: "7183",
-						plan_id: "12313",
-						public_key: "pk_4c4440eed53a6dd7637b96b2b82c0",
-						image: "https://www.codekitwp.com/logo.svg"
-					});
+		fsPopupScript.type = "text/javascript";
+		fsPopupScript.src = "https://checkout.freemius.com/checkout.min.js?ck=" + cacheKiller;
+		fsPopupScript.onload = () => {
+			(() => {
+				// eslint-disable-next-line
+				this.handler = FS.Checkout.configure({
+					plugin_id: "7183",
+					plan_id: "12313",
+					public_key: "pk_4c4440eed53a6dd7637b96b2b82c0",
+					image: "https://www.codekitwp.com/logo.svg"
+				});
 
-					const buyParam = this.$route.query.buy;
-					if (buyParam) {
-						const planMap = {
-							unlimited: "unlimited",
-							"single-site": "1",
-							"5-sites": "5",
-							"3-sites": "5"
-						};
-						const licenseType = planMap[buyParam];
-						if (licenseType) {
-							this.openPopup(licenseType, this.$route.query.trial === "true" || this.$route.query.trial === "free");
-						}
+				const buyParam = this.$route.query.buy;
+				if (buyParam) {
+					const planMap = {
+						unlimited: "unlimited",
+						"single-site": "1",
+						"5-sites": "5",
+						"3-sites": "5"
+					};
+					const licenseType = planMap[buyParam];
+					if (licenseType) {
+						this.openPopup(licenseType, this.$route.query.trial === "true" || this.$route.query.trial === "free");
 					}
-				})();
-			};
+				}
+			})();
+		};
 
-			document.getElementsByTagName("head")[0].appendChild(fsPopupScript);
-		}, 500);
+		document.getElementsByTagName("head")[0].appendChild(fsPopupScript);
 	},
 	methods: {
 		openPopup(licenseType, isTrial = false) {
 			if (!this.handler) {
 				const base = `https://checkout.freemius.com/mode/dialog/plugin/7183/plan/12313/licenses/${licenseType}/`;
-				window.location.href = isTrial ? `${base}?trial=free` : `${base}billing_cycle/${this.billingCycle}/`;
+				window.location.href = isTrial ? `${base}?trial=free` : `${base}?billing_cycle=${this.billingCycle}`;
 				return;
 			}
 
